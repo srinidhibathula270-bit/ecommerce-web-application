@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🛒 MyStore</h2>
+
+    <input type="text" placeholder="Search products...">
+
+    <div>
+        <button onclick="window.location.href='login.html'">
+            👤 Login
+        </button>
+
+        <button onclick="window.location.href='cart.html'">
+            🛒 Cart (<span id="count">0</span>)
+        </button>
+    </div>
+</header>
+
+<h1>Featured Products</h1>
+
+<div class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/180" alt="">
+        <h3>Wireless Headphones</h3>
+        <p>₹1999</p>
+        <button class="cartBtn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/180" alt="">
+        <h3>Smart Watch</h3>
+        <p>₹2999</p>
+        <button class="cartBtn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/180" alt="">
+        <h3>Bluetooth Speaker</h3>
+        <p>₹1499</p>
+        <button class="cartBtn">Add to Cart</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
